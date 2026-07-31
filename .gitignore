@@ -1,0 +1,11 @@
+.gradle/
+.kotlin/
+.idea/
+**/build/
+local.properties
+keystore.properties
+keystore/
+*.iml
+.DS_Store
+iosApp/Pods/
+iosApp/DerivedData/
